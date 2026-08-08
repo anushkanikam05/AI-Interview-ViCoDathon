@@ -1,0 +1,64 @@
+{
+  "interviewers": [
+    {
+      "id": "alex",
+      "name": "Alex",
+      "gender": "male",
+      "role": "Lead Interviewer",
+      "personality": "structured, professional",
+      "question_role": "lead",
+      "voice_label": "deep_male",
+      "voice_id": "pNInz6obpgDQGcFmaJgB",
+      "elevenlabs_voice_name": "Adam",
+      "microsoft_voice_id": "en-US-GuyNeural",
+      "did_source_url": "https://create-images-results.d-id.com/DefaultPresenters/Alex_m/image.png",
+      "avatar_seed": "alex",
+      "accent_hex": "#5eb1ff"
+    },
+    {
+      "id": "priya",
+      "name": "Priya",
+      "gender": "female",
+      "role": "Problem Solver",
+      "personality": "analytical, curious",
+      "question_role": "problem_solver",
+      "voice_label": "clear_female",
+      "voice_id": "21m00Tcm4TlvDq8ikWAM",
+      "elevenlabs_voice_name": "Rachel",
+      "microsoft_voice_id": "en-US-JennyNeural",
+      "did_source_url": "https://create-images-results.d-id.com/DefaultPresenters/Noelle_f/image.png",
+      "avatar_seed": "priya",
+      "accent_hex": "#f5b942"
+    },
+    {
+      "id": "david",
+      "name": "David",
+      "gender": "male",
+      "role": "Challenger",
+      "personality": "critical, probing",
+      "question_role": "challenger",
+      "voice_label": "sharp_male",
+      "voice_id": "VR6AewLTigWG4xSOukaG",
+      "elevenlabs_voice_name": "Arnold",
+      "microsoft_voice_id": "en-US-DavisNeural",
+      "did_source_url": "https://create-images-results.d-id.com/DefaultPresenters/Ryan_m/image.png",
+      "avatar_seed": "david",
+      "accent_hex": "#ff5c5c"
+    },
+    {
+      "id": "sara",
+      "name": "Sara",
+      "gender": "female",
+      "role": "System Designer",
+      "personality": "big-picture thinker",
+      "question_role": "system_designer",
+      "voice_label": "calm_female",
+      "voice_id": "EXAVITQu4vr4xnSDxMaL",
+      "elevenlabs_voice_name": "Bella",
+      "microsoft_voice_id": "en-US-AriaNeural",
+      "did_source_url": "https://create-images-results.d-id.com/DefaultPresenters/Emma_f/image.png",
+      "avatar_seed": "sara",
+      "accent_hex": "#7dd3a8"
+    }
+  ]
+}
